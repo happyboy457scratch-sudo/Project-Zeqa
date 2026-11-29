@@ -396,10 +396,22 @@
     "imageUrl": "https://app.zeqa.net/cosmetic/preview/killphrase/59.webp"
   },
   {
+    "name": "Slashed",
+    "rarity": "rare",
+    "category": "Killphrase",
+    "imageUrl": "https://app.zeqa.net/cosmetic/preview/killphrase/60.webp"
+  },
+  {
     "name": "Clawed",
     "rarity": "common",
     "category": "Killphrase",
     "imageUrl": "https://app.zeqa.net/cosmetic/preview/killphrase/61.webp"
+  },
+  {
+    "name": "Lost All Aura",
+    "rarity": "common",
+    "category": "Killphrase",
+    "imageUrl": "https://app.zeqa.net/cosmetic/preview/killphrase/62.webp"
   },
   {
     "name": "Clip-Farmed",
@@ -756,6 +768,18 @@
     "imageUrl": "https://app.zeqa.net/cosmetic/preview/artifact/58.webp"
   },
   {
+    "name": "Katana Wing",
+    "rarity": "legendary",
+    "category": "Artifact",
+    "imageUrl": "https://app.zeqa.net/cosmetic/preview/artifact/59.webp"
+  },
+  {
+    "name": "Raijin Drums",
+    "rarity": "epic",
+    "category": "Artifact",
+    "imageUrl": "https://app.zeqa.net/cosmetic/preview/artifact/60.webp"
+  },
+  {
     "name": "Shirasaya Flag",
     "rarity": "rare",
     "category": "Artifact",
@@ -774,34 +798,10 @@
     "imageUrl": "https://app.zeqa.net/cosmetic/preview/artifact/63.webp"
   },
   {
-    "name": "Green Yukata",
-    "rarity": "legendary",
+    "name": "Japan Headband",
+    "rarity": "rare",
     "category": "Artifact",
-    "imageUrl": "https://app.zeqa.net/cosmetic/preview/artifact/64.webp"
-  },
-  {
-    "name": "Cat Mask",
-    "rarity": "limited",
-    "category": "Artifact",
-    "imageUrl": "https://app.zeqa.net/cosmetic/preview/artifact/71.webp"
-  },
-  {
-    "name": "Dog Mask",
-    "rarity": "limited",
-    "category": "Artifact",
-    "imageUrl": "https://app.zeqa.net/cosmetic/preview/artifact/72.webp"
-  },
-  {
-    "name": "Little Frog",
-    "rarity": "limited",
-    "category": "Artifact",
-    "imageUrl": "https://app.zeqa.net/cosmetic/preview/artifact/74.webp"
-  },
-  {
-    "name": "Lean Pack",
-    "rarity": "legendary",
-    "category": "Artifact",
-    "imageUrl": "https://app.zeqa.net/cosmetic/preview/artifact/75.webp"
+    "imageUrl": "https://app.zeqa.net/cosmetic/preview/artifact/67.webp"
   },
   {
     "name": "Stardust Wings",
@@ -1386,22 +1386,10 @@
     "imageUrl": "https://app.zeqa.net/cosmetic/preview/artifact/197.webp"
   },
   {
-    "name": "Aqua Glorious Wings",
+    "name": "Green Glorious Wings",
     "rarity": "limited",
     "category": "Artifact",
-    "imageUrl": "https://app.zeqa.net/cosmetic/preview/artifact/199.webp"
-  },
-  {
-    "name": "Blue Glorious Wings",
-    "rarity": "limited",
-    "category": "Artifact",
-    "imageUrl": "https://app.zeqa.net/cosmetic/preview/artifact/200.webp"
-  },
-  {
-    "name": "Pink Glorious Wings",
-    "rarity": "limited",
-    "category": "Artifact",
-    "imageUrl": "https://app.zeqa.net/cosmetic/preview/artifact/201.webp"
+    "imageUrl": "https://app.zeqa.net/cosmetic/preview/artifact/198.webp"
   },
   {
     "name": "Purple Glorious Wings",
@@ -1914,10 +1902,28 @@
     "imageUrl": "https://app.zeqa.net/cosmetic/preview/cape/58.webp"
   },
   {
+    "name": "Zeqa Staff",
+    "rarity": "limited",
+    "category": "Cape",
+    "imageUrl": "https://app.zeqa.net/cosmetic/preview/cape/59.webp"
+  },
+  {
     "name": "Samurai Helmet",
     "rarity": "rare",
     "category": "Cape",
     "imageUrl": "https://app.zeqa.net/cosmetic/preview/cape/60.webp"
+  },
+  {
+    "name": "Rick Roll",
+    "rarity": "limited",
+    "category": "Cape",
+    "imageUrl": "https://app.zeqa.net/cosmetic/preview/cape/61.webp"
+  },
+  {
+    "name": "Valentine 2022 - Bed Heart",
+    "rarity": "limited",
+    "category": "Cape",
+    "imageUrl": "https://app.zeqa.net/cosmetic/preview/cape/62.webp"
   },
   {
     "name": "Valentine 2022 - Rose",
@@ -1926,34 +1932,28 @@
     "imageUrl": "https://app.zeqa.net/cosmetic/preview/cape/63.webp"
   },
   {
-    "name": "Baby Yoda",
-    "rarity": "rare",
-    "category": "Cape",
-    "imageUrl": "https://app.zeqa.net/cosmetic/preview/cape/68.webp"
-  },
-  {
-    "name": "Confused Winnie",
-    "rarity": "common",
-    "category": "Cape",
-    "imageUrl": "https://app.zeqa.net/cosmetic/preview/cape/69.webp"
-  },
-  {
-    "name": "Cukiee",
-    "rarity": "epic",
-    "category": "Cape",
-    "imageUrl": "https://app.zeqa.net/cosmetic/preview/cape/70.webp"
-  },
-  {
-    "name": "Tea Time Kermit",
-    "rarity": "legendary",
-    "category": "Cape",
-    "imageUrl": "https://app.zeqa.net/cosmetic/preview/cape/73.webp"
-  },
-  {
-    "name": "R3 X ZEQA",
+    "name": "Valentine 2022 - Black Heart",
     "rarity": "limited",
     "category": "Cape",
-    "imageUrl": "https://app.zeqa.net/cosmetic/preview/cape/74.webp"
+    "imageUrl": "https://app.zeqa.net/cosmetic/preview/cape/65.webp"
+  },
+  {
+    "name": "Valentine 2022 - Teddy",
+    "rarity": "limited",
+    "category": "Cape",
+    "imageUrl": "https://app.zeqa.net/cosmetic/preview/cape/66.webp"
+  },
+  {
+    "name": "Valentine 2022 - White Heart",
+    "rarity": "limited",
+    "category": "Cape",
+    "imageUrl": "https://app.zeqa.net/cosmetic/preview/cape/67.webp"
+  },
+  {
+    "name": "Pride - Non Binary",
+    "rarity": "limited",
+    "category": "Cape",
+    "imageUrl": "https://app.zeqa.net/cosmetic/preview/cape/101.webp"
   },
   {
     "name": "Pride - Pansexual",
@@ -2532,10 +2532,22 @@
     "imageUrl": "https://app.zeqa.net/cosmetic/preview/cape/197.webp"
   },
   {
-    "name": "Rose Glass",
+    "name": "RGB Heart",
     "rarity": "exotic",
     "category": "Cape",
-    "imageUrl": "https://app.zeqa.net/cosmetic/preview/cape/199.webp"
+    "imageUrl": "https://app.zeqa.net/cosmetic/preview/cape/198.webp"
+  },
+  {
+    "name": "Enchanters Cape",
+    "rarity": "legendary",
+    "category": "Cape",
+    "imageUrl": "https://app.zeqa.net/cosmetic/preview/cape/200.webp"
+  },
+  {
+    "name": "Skull",
+    "rarity": "legendary",
+    "category": "Cape",
+    "imageUrl": "https://app.zeqa.net/cosmetic/preview/cape/201.webp"
   },
   {
     "name": "Wizards Cape",
