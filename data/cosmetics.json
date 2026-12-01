@@ -390,16 +390,34 @@
     "imageUrl": "https://app.zeqa.net/cosmetic/preview/killphrase/58.webp"
   },
   {
+    "name": "Picked Up",
+    "rarity": "epic",
+    "category": "Killphrase",
+    "imageUrl": "https://app.zeqa.net/cosmetic/preview/killphrase/59.webp"
+  },
+  {
     "name": "Slashed",
     "rarity": "rare",
     "category": "Killphrase",
     "imageUrl": "https://app.zeqa.net/cosmetic/preview/killphrase/60.webp"
   },
   {
+    "name": "Clawed",
+    "rarity": "common",
+    "category": "Killphrase",
+    "imageUrl": "https://app.zeqa.net/cosmetic/preview/killphrase/61.webp"
+  },
+  {
     "name": "Lost All Aura",
     "rarity": "common",
     "category": "Killphrase",
     "imageUrl": "https://app.zeqa.net/cosmetic/preview/killphrase/62.webp"
+  },
+  {
+    "name": "Clip-Farmed",
+    "rarity": "rare",
+    "category": "Killphrase",
+    "imageUrl": "https://app.zeqa.net/cosmetic/preview/killphrase/63.webp"
   },
   {
     "name": "Mewing Streak",
@@ -756,10 +774,28 @@
     "imageUrl": "https://app.zeqa.net/cosmetic/preview/artifact/58.webp"
   },
   {
+    "name": "Katana Wing",
+    "rarity": "legendary",
+    "category": "Artifact",
+    "imageUrl": "https://app.zeqa.net/cosmetic/preview/artifact/59.webp"
+  },
+  {
+    "name": "Raijin Drums",
+    "rarity": "epic",
+    "category": "Artifact",
+    "imageUrl": "https://app.zeqa.net/cosmetic/preview/artifact/60.webp"
+  },
+  {
     "name": "Shirasaya Flag",
     "rarity": "rare",
     "category": "Artifact",
     "imageUrl": "https://app.zeqa.net/cosmetic/preview/artifact/61.webp"
+  },
+  {
+    "name": "White Karate Gi",
+    "rarity": "epic",
+    "category": "Artifact",
+    "imageUrl": "https://app.zeqa.net/cosmetic/preview/artifact/62.webp"
   },
   {
     "name": "Candy Cane",
@@ -774,22 +810,58 @@
     "imageUrl": "https://app.zeqa.net/cosmetic/preview/artifact/66.webp"
   },
   {
-    "name": "Sumo Suit",
+    "name": "Hacker Jetpack",
+    "rarity": "rare",
+    "category": "Artifact",
+    "imageUrl": "https://app.zeqa.net/cosmetic/preview/artifact/85.webp"
+  },
+  {
+    "name": "Cyborg Suit",
     "rarity": "legendary",
     "category": "Artifact",
-    "imageUrl": "https://app.zeqa.net/cosmetic/preview/artifact/70.webp"
+    "imageUrl": "https://app.zeqa.net/cosmetic/preview/artifact/86.webp"
   },
   {
-    "name": "Cat Mask",
-    "rarity": "limited",
+    "name": "Tech Wing",
+    "rarity": "epic",
     "category": "Artifact",
-    "imageUrl": "https://app.zeqa.net/cosmetic/preview/artifact/71.webp"
+    "imageUrl": "https://app.zeqa.net/cosmetic/preview/artifact/87.webp"
   },
   {
-    "name": "Little Frog",
+    "name": "Sky Island",
     "rarity": "limited",
     "category": "Artifact",
-    "imageUrl": "https://app.zeqa.net/cosmetic/preview/artifact/74.webp"
+    "imageUrl": "https://app.zeqa.net/cosmetic/preview/artifact/88.webp"
+  },
+  {
+    "name": "Muramasa",
+    "rarity": "limited",
+    "category": "Artifact",
+    "imageUrl": "https://app.zeqa.net/cosmetic/preview/artifact/89.webp"
+  },
+  {
+    "name": "Fire Wing",
+    "rarity": "limited",
+    "category": "Artifact",
+    "imageUrl": "https://app.zeqa.net/cosmetic/preview/artifact/90.webp"
+  },
+  {
+    "name": "10K DISCORD ARTIFACT",
+    "rarity": "limited",
+    "category": "Artifact",
+    "imageUrl": "https://app.zeqa.net/cosmetic/preview/artifact/91.webp"
+  },
+  {
+    "name": "10K Cute Wumpus",
+    "rarity": "limited",
+    "category": "Artifact",
+    "imageUrl": "https://app.zeqa.net/cosmetic/preview/artifact/92.webp"
+  },
+  {
+    "name": "Burger Hat",
+    "rarity": "limited",
+    "category": "Artifact",
+    "imageUrl": "https://app.zeqa.net/cosmetic/preview/artifact/93.webp"
   },
   {
     "name": "Hotdog Hat",
@@ -1950,58 +2022,82 @@
     "imageUrl": "https://app.zeqa.net/cosmetic/preview/cape/58.webp"
   },
   {
+    "name": "Zeqa Staff",
+    "rarity": "limited",
+    "category": "Cape",
+    "imageUrl": "https://app.zeqa.net/cosmetic/preview/cape/59.webp"
+  },
+  {
+    "name": "Samurai Helmet",
+    "rarity": "rare",
+    "category": "Cape",
+    "imageUrl": "https://app.zeqa.net/cosmetic/preview/cape/60.webp"
+  },
+  {
+    "name": "Rick Roll",
+    "rarity": "limited",
+    "category": "Cape",
+    "imageUrl": "https://app.zeqa.net/cosmetic/preview/cape/61.webp"
+  },
+  {
     "name": "Valentine 2022 - Bed Heart",
     "rarity": "limited",
     "category": "Cape",
     "imageUrl": "https://app.zeqa.net/cosmetic/preview/cape/62.webp"
   },
   {
-    "name": "Valentine 2022 - Teddy",
+    "name": "Valentine 2022 - Rose",
     "rarity": "limited",
     "category": "Cape",
-    "imageUrl": "https://app.zeqa.net/cosmetic/preview/cape/66.webp"
+    "imageUrl": "https://app.zeqa.net/cosmetic/preview/cape/63.webp"
   },
   {
-    "name": "Baby Yoda",
-    "rarity": "rare",
+    "name": "Zeqentine 2022",
+    "rarity": "limited",
     "category": "Cape",
-    "imageUrl": "https://app.zeqa.net/cosmetic/preview/cape/68.webp"
+    "imageUrl": "https://app.zeqa.net/cosmetic/preview/cape/64.webp"
   },
   {
-    "name": "Confused Winnie",
-    "rarity": "common",
+    "name": "Easter 2022 - Bunny 2",
+    "rarity": "limited",
     "category": "Cape",
-    "imageUrl": "https://app.zeqa.net/cosmetic/preview/cape/69.webp"
+    "imageUrl": "https://app.zeqa.net/cosmetic/preview/cape/86.webp"
   },
   {
-    "name": "Cukiee",
-    "rarity": "epic",
+    "name": "Berry",
+    "rarity": "limited",
     "category": "Cape",
-    "imageUrl": "https://app.zeqa.net/cosmetic/preview/cape/70.webp"
+    "imageUrl": "https://app.zeqa.net/cosmetic/preview/cape/87.webp"
   },
   {
-    "name": "Emlu",
-    "rarity": "epic",
+    "name": "Kirby",
+    "rarity": "limited",
     "category": "Cape",
-    "imageUrl": "https://app.zeqa.net/cosmetic/preview/cape/71.webp"
+    "imageUrl": "https://app.zeqa.net/cosmetic/preview/cape/88.webp"
   },
   {
-    "name": "Minion",
-    "rarity": "legendary",
+    "name": "Rose",
+    "rarity": "limited",
     "category": "Cape",
-    "imageUrl": "https://app.zeqa.net/cosmetic/preview/cape/72.webp"
+    "imageUrl": "https://app.zeqa.net/cosmetic/preview/cape/89.webp"
   },
   {
-    "name": "Tea Time Kermit",
-    "rarity": "legendary",
+    "name": "Scroll",
+    "rarity": "limited",
     "category": "Cape",
-    "imageUrl": "https://app.zeqa.net/cosmetic/preview/cape/73.webp"
+    "imageUrl": "https://app.zeqa.net/cosmetic/preview/cape/90.webp"
   },
   {
-    "name": "Missing Texture",
-    "rarity": "legendary",
+    "name": "Trophy",
+    "rarity": "limited",
     "category": "Cape",
-    "imageUrl": "https://app.zeqa.net/cosmetic/preview/cape/75.webp"
+    "imageUrl": "https://app.zeqa.net/cosmetic/preview/cape/91.webp"
+  },
+  {
+    "name": "Earth Board",
+    "rarity": "limited",
+    "category": "Cape",
+    "imageUrl": "https://app.zeqa.net/cosmetic/preview/cape/92.webp"
   },
   {
     "name": "SheeShult",
