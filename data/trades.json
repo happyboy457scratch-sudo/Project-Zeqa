@@ -39877,5 +39877,26 @@
     "shards": "555",
     "total_shards": "555",
     "raw_trade": "BOiL 555 \u2192 Chainmail Nov 30"
+  },
+  {
+    "item": "Gravestone +6 more Chainmail",
+    "quantity": 1,
+    "shards": "555",
+    "total_shards": "555",
+    "raw_trade": "Dec 18 BOiL 555 53.3k \u2192 Gravestone +6 more Chainmail"
+  },
+  {
+    "item": "Chainmail",
+    "quantity": 1,
+    "shards": "555",
+    "total_shards": "555",
+    "raw_trade": "BOiL 555 \u2192 Chainmail Dec 18"
+  },
+  {
+    "item": "Gravestone +6 more",
+    "quantity": 1,
+    "shards": "53.3k",
+    "total_shards": "53.3k",
+    "raw_trade": "53.3k \u2192 Gravestone +6 more"
   }
 ]
