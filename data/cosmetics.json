@@ -414,12 +414,6 @@
     "imageUrl": "https://app.zeqa.net/cosmetic/preview/killphrase/62.webp"
   },
   {
-    "name": "Clip-Farmed",
-    "rarity": "rare",
-    "category": "Killphrase",
-    "imageUrl": "https://app.zeqa.net/cosmetic/preview/killphrase/63.webp"
-  },
-  {
     "name": "Mewing Streak",
     "rarity": "rare",
     "category": "Killphrase",
@@ -780,28 +774,22 @@
     "imageUrl": "https://app.zeqa.net/cosmetic/preview/artifact/59.webp"
   },
   {
-    "name": "Raijin Drums",
-    "rarity": "epic",
-    "category": "Artifact",
-    "imageUrl": "https://app.zeqa.net/cosmetic/preview/artifact/60.webp"
-  },
-  {
-    "name": "Shirasaya Flag",
+    "name": "Candy Cane",
     "rarity": "rare",
     "category": "Artifact",
-    "imageUrl": "https://app.zeqa.net/cosmetic/preview/artifact/61.webp"
+    "imageUrl": "https://app.zeqa.net/cosmetic/preview/artifact/63.webp"
   },
   {
-    "name": "White Karate Gi",
+    "name": "Pink Kimono",
+    "rarity": "legendary",
+    "category": "Artifact",
+    "imageUrl": "https://app.zeqa.net/cosmetic/preview/artifact/65.webp"
+  },
+  {
+    "name": "Black Karate Gi",
     "rarity": "epic",
     "category": "Artifact",
-    "imageUrl": "https://app.zeqa.net/cosmetic/preview/artifact/62.webp"
-  },
-  {
-    "name": "Japan Headband",
-    "rarity": "rare",
-    "category": "Artifact",
-    "imageUrl": "https://app.zeqa.net/cosmetic/preview/artifact/67.webp"
+    "imageUrl": "https://app.zeqa.net/cosmetic/preview/artifact/66.webp"
   },
   {
     "name": "Tatakae",
@@ -810,10 +798,16 @@
     "imageUrl": "https://app.zeqa.net/cosmetic/preview/artifact/68.webp"
   },
   {
-    "name": "Waist Lightsaber",
-    "rarity": "common",
+    "name": "Sumo Suit",
+    "rarity": "legendary",
     "category": "Artifact",
-    "imageUrl": "https://app.zeqa.net/cosmetic/preview/artifact/69.webp"
+    "imageUrl": "https://app.zeqa.net/cosmetic/preview/artifact/70.webp"
+  },
+  {
+    "name": "Cat Mask",
+    "rarity": "limited",
+    "category": "Artifact",
+    "imageUrl": "https://app.zeqa.net/cosmetic/preview/artifact/71.webp"
   },
   {
     "name": "Dog Mask",
@@ -2124,22 +2118,40 @@
     "imageUrl": "https://app.zeqa.net/cosmetic/preview/cape/61.webp"
   },
   {
-    "name": "Valentine 2022 - Bed Heart",
+    "name": "Zeqentine 2022",
     "rarity": "limited",
     "category": "Cape",
-    "imageUrl": "https://app.zeqa.net/cosmetic/preview/cape/62.webp"
+    "imageUrl": "https://app.zeqa.net/cosmetic/preview/cape/64.webp"
   },
   {
-    "name": "Valentine 2022 - Rose",
+    "name": "Valentine 2022 - Black Heart",
     "rarity": "limited",
     "category": "Cape",
-    "imageUrl": "https://app.zeqa.net/cosmetic/preview/cape/63.webp"
+    "imageUrl": "https://app.zeqa.net/cosmetic/preview/cape/65.webp"
   },
   {
-    "name": "Confused Winnie",
-    "rarity": "common",
+    "name": "Valentine 2022 - Teddy",
+    "rarity": "limited",
     "category": "Cape",
-    "imageUrl": "https://app.zeqa.net/cosmetic/preview/cape/69.webp"
+    "imageUrl": "https://app.zeqa.net/cosmetic/preview/cape/66.webp"
+  },
+  {
+    "name": "Cukiee",
+    "rarity": "epic",
+    "category": "Cape",
+    "imageUrl": "https://app.zeqa.net/cosmetic/preview/cape/70.webp"
+  },
+  {
+    "name": "Emlu",
+    "rarity": "epic",
+    "category": "Cape",
+    "imageUrl": "https://app.zeqa.net/cosmetic/preview/cape/71.webp"
+  },
+  {
+    "name": "Minion",
+    "rarity": "legendary",
+    "category": "Cape",
+    "imageUrl": "https://app.zeqa.net/cosmetic/preview/cape/72.webp"
   },
   {
     "name": "Tea Time Kermit",
